@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Student Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div>
+                <h1>StudyFlow</h1>
+                <p>Your Smart Student Task Manager</p>
+            </div>
+            <div class="date" id="today"></div>
+        </header>
+
+        <section class="welcome">
+            <h2>Welcome back, Student! 👋</h2>
+            <p>Plan your day, manage your tasks and achieve your goals.</p>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <span>Total Tasks</span>
+                <h2 id="totalTasks">0</h2>
+            </div>
+            <div class="stat-card">
+                <span>Pending Tasks</span>
+                <h2 id="pendingTasks">0</h2>
+            </div>
+            <div class="stat-card">
+                <span>Completed Tasks</span>
+                <h2 id="completedTasks">0</h2>
+            </div>
+        </section>
+
+        <section class="progress-section">
+            <div class="progress-heading">
+                <h3>Overall Progress</h3>
+                <span id="progressText">0%</span>
+            </div>
+            <div class="progress-bar">
+                <div id="progressFill"></div>
+            </div>
+        </section>
+
+        <section class="task-section">
+            <h2>My Tasks</h2>
+
+            <form id="taskForm">
+                <input type="text" id="taskInput"
+                    placeholder="Enter your task..." required>
+
+                <input type="date" id="deadlineInput" required>
+
+                <button type="submit">+ Add Task</button>
+            </form>
+
+            <div class="filters">
+                <button class="filter active" data-filter="all">All</button>
+                <button class="filter" data-filter="pending">Pending</button>
+                <button class="filter" data-filter="completed">Completed</button>
+            </div>
+
+            <div id="taskList"></div>
+        </section>
+
+        <footer>
+            <p>StudyFlow | Smart Student Task Manager</p>
+            <p>Stay Focused. Stay Productive.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
